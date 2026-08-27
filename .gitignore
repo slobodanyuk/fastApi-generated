@@ -1,0 +1,24 @@
+# Виртуальное окружение
+.venv/
+venv/
+env/
+
+# Кэш Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Инструменты разработки и тестирования
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Локальные переменные окружения
+.env
+.env.*
+!.env.example
+
+# Временные файлы и логи
+*.log
+tmp/
+temp/
